@@ -1,0 +1,8 @@
+El veloz zorro marrón salta sobre el perro perezoso.
+Node.js es un entorno de ejecución para JavaScript del lado del servidor.
+Fue creado por Ryan Dahl en 2009 y utiliza el motor V8 de Google Chrome.
+
+Con Node podemos leer archivos, crear servidores HTTP y mucho más.
+Este es un archivo de prueba para el script analizar.js.
+
+
